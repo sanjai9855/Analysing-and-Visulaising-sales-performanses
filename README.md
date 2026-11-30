@@ -7,4 +7,5 @@ stacked bar chart).
 Using Pivot Tables for dynamic data summarization.
 Building interactive dashboards.
 Performing basic regression analysis.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5fc53ea-db5b-4456-9fc9-cd7643f229b1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/79626b03-6c33-49f4-a4b2-a1e32e96a4f3" />
+
